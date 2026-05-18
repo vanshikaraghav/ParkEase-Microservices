@@ -1,0 +1,17 @@
+com\parkease\vehicle\security\JwtAuthFilter.class
+com\parkease\vehicle\config\SwaggerConfig.class
+com\parkease\vehicle\config\SecurityConfig.class
+com\parkease\vehicle\entity\Vehicle.class
+com\parkease\vehicle\dto\VehicleResponse.class
+com\parkease\vehicle\exception\GlobalExceptionHandler.class
+com\parkease\vehicle\controller\VehicleController.class
+com\parkease\vehicle\entity\VehicleCategory.class
+com\parkease\vehicle\service\impl\VehicleServiceImpl.class
+com\parkease\vehicle\exception\GlobalExceptionHandler$ErrorResponse.class
+com\parkease\vehicle\dto\VehicleResponse$VehicleResponseBuilder.class
+com\parkease\vehicle\repository\VehicleRepository.class
+com\parkease\vehicle\exception\VehicleAlreadyExistsException.class
+com\parkease\vehicle\exception\VehicleNotFoundException.class
+com\parkease\vehicle\dto\VehicleRequest.class
+com\parkease\vehicle\VehicleServiceApplication.class
+com\parkease\vehicle\entity\Vehicle$VehicleBuilder.class
