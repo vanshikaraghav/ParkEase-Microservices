@@ -1,0 +1,15 @@
+com\parkease\analytics\AnalyticsServiceApplication.class
+com\parkease\analytics\config\RabbitMQConfig.class
+com\parkease\analytics\service\AnalyticsService.class
+com\parkease\analytics\entity\BookingEvent$BookingEventBuilder.class
+com\parkease\analytics\entity\AuditLog$AuditLogBuilder.class
+com\parkease\analytics\entity\AuditLog.class
+com\parkease\analytics\controller\AnalyticsController.class
+com\parkease\analytics\security\JwtAuthFilter.class
+com\parkease\analytics\repository\AuditLogRepository.class
+com\parkease\analytics\consumer\AnalyticsConsumer.class
+com\parkease\analytics\repository\BookingEventRepository.class
+com\parkease\analytics\config\SecurityConfig.class
+com\parkease\analytics\controller\AuditController.class
+com\parkease\analytics\client\BookingServiceClient.class
+com\parkease\analytics\entity\BookingEvent.class

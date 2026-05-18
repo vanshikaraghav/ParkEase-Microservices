@@ -1,0 +1,13 @@
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\AnalyticsServiceApplication.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\entity\BookingEvent.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\security\JwtAuthFilter.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\client\BookingServiceClient.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\config\RabbitMQConfig.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\repository\AuditLogRepository.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\config\SecurityConfig.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\service\AnalyticsService.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\controller\AnalyticsController.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\entity\AuditLog.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\consumer\AnalyticsConsumer.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\controller\AuditController.java
+E:\Parking-Lot-workspace\Parking-Lot-workspace\analytics-service\src\main\java\com\parkease\analytics\repository\BookingEventRepository.java
