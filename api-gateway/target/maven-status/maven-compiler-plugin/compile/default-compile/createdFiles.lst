@@ -1,0 +1,4 @@
+com\parkease\gateway\filter\AuthFilter.class
+com\parkease\gateway\controller\FallbackController.class
+com\parkease\gateway\ApiGatewayApplication.class
+com\parkease\gateway\filter\AuthFilter$Config.class
